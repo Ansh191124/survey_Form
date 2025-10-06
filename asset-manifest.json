@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/survey/static/css/main.980efd9d.css",
+    "main.js": "/survey/static/js/main.5114e442.js",
+    "index.html": "/survey/index.html",
+    "main.980efd9d.css.map": "/survey/static/css/main.980efd9d.css.map",
+    "main.5114e442.js.map": "/survey/static/js/main.5114e442.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.980efd9d.css",
+    "static/js/main.5114e442.js"
+  ]
+}
